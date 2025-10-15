@@ -1,0 +1,26 @@
+<html>
+    <head>
+    <style>
+        body{
+            background-color: tan;
+            color: black;
+        }
+        /*on screen that are 992pb wide or less, the bagckground color is blue*/
+        @media screen and (max-width:992px){
+            body{
+                background-color: blue;
+                color: white;
+            } }
+            /*screens that are 600px wide or less, the background color is olive*/
+            @media screen and (max-width:600px) {
+            body{
+                background-color: olive;
+                columns: white;
+            }}
+    </style>
+    </head>
+    <body>
+        <h1>resize the browser window to see the effect</h1>
+        <p> by default the default color of the document is tan if the screen size is 992 or less,the color will change tl blue.if it is 600px or less it will change to olive</p>
+    </body>
+</html>

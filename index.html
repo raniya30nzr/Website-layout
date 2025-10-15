@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+    
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        body{
+            font-family: Arial;
+            padding: 10px;
+            background: #f1f1f1;
+        }
+        /*header/blog title*/
+        .header{
+            padding: 30px;
+            text-align: center;
+            background: white;
+        }
+        .header h1{
+            font-size: 50px;
+        }
+        /*style the top navigation bar*/
+        .topnav{
+            overflow: hidden;
+            background-color: #333;
+        }
+        /* style the topnav link*/
+        .topnav a{
+            float: left;
+            display: block;
+            color: #f2f2f2;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+        }
+        /* chenge color on hover*/
+        .topnav a:hover{
+            background-color: #ddd;
+            color: black;
+        }
+        /*create two unegual coloums that floats each other*/
+        /*left coloum*/
+        .left column{
+            float: left;
+            width: 75%;
+        }
+         /* Right column */
+         .right column{
+            float: left;
+            width: 25%;
+            background-color: #f1f1f1;
+            padding-left: 20px;
+         }
+        /*fake image*/
+        .fakeimg{
+            background-color: #aaa;
+            width: 100%;
+            padding: 20px;
+        }
+        /*add a card effect for article*/
+        .card{
+            background-color: white;
+            padding: 20px;
+            margin-top: 20px;
+            }
+            /*clear floats after columns*/
+            .row::after{
+                content: "";
+                display: table;
+                clear: both;
+            }
+            /*footer*/
+            .footer{
+                padding: 20px;
+                text-align: center;
+                background:#ddd ;
+                margin-top: 20px;
+            }
+            /*responsive layout- when screen is lessthan 800 px widemake two coloumns stack on top of each other instead of next to each other*/
+            @media screen and (max-width:800px) {
+                .leftcolumn, .rightcolumn{
+                    width: 100%;
+                    padding: 0;
+                }
+            }
+            /*responsive layout when the screen is less than 400px wide, make the navigation link stack on top of other instead of next to each other*/
+            @media screen and (max-width:400px) {
+                .topnav a{
+                    float: none;
+                    width: 100%;
+                }
+            }
+    </style>
+    </head>
+    <body>
+        <div class="header">
+            <h1>my website</h1>
+            <p> resize the browser windowb to see the effect</p>
+            </div>
+            <div class="topnav">
+                <a href="#"></a>
+                <a href="#"></a>
+                <a href="#"></a>
+                <a href="#" style="float: right;">link </a>
+            </div>
+            <div class="row">
+                <div class="leftcolumn">
+                    <div class="card">
+                        <h2>title heading</h2>
+                        <h5>title description,dec7,2017</h5>
+                        <div class="fakeimg" style="height: 200px;">image</div>
+                        <p>some text</p>
+                        <p>qwertyuioptyuiopghjklxcvbnm,.xcvbnm,.vbnm,cvbnm,cvbnm,vcbnm,cvbnm,vbnm,vbnm,qwrertyuokjkhgfdsazxcvbnmnbvccsassdfghjkiuytryesdxcvbn hgvbn
+                            sdfghjkldxfcgvhbjnkxdcfvbnmxcvbnmxcvbnmxcvbnmxcvbnmxcvbnmn mkfghjfghjgh
+                            cvbvbvbvbbbbbbbbnnnnnn
+                        </p>
+                    </div>
+                    <div class="card">
+                        <h2> title heading</h2>
+                        <h5> title description, sep2,2017</h5>
+                        <div class="fakeimg" style="height: 200px;"></div>
+                        <p>some text..</p>
+                        <p>qwertyuioptyuiopghjklxcvbnm,.xcvbnm,.vbnm,cvbnm,cvbnm,vcbnm,cvbnm,vbnm,vbnm,qwrertyuokjkhgfdsazxcvbnmnbvccsassdfghjkiuytryesdxcvbn hgvbn
+                            sdfghjkldxfcgvhbjnkxdcfvbnmxcvbnmxcvbnmxcvbnmxcvbnmxcvbnmn mkfghjfghjgh
+                            cvbvbvbvbbbbbbbbnnnnnn</p>
+                    </div>
+                    <div class="rightcolumn">
+                        <div class="card">
+                            <h2>about me</h2>
+                            <div class="fakeimg" style="height: 100px;">image</div>
+                            <p>qwertyuioptyuiopghjklxcvbnm,.xcvbnm,.vbnm,cvbnm,cvbnm,vcbnm,cvbnm,vbnm,vbnm,</p>
+                        </div>
+                        <div class="card">
+                            <h3>popular post</h3>
+                            <div class="fakeimg">
+                                <p>image</p>
+                            </div>
+                        <div class="fakeimg">
+                            <p>image</p>
+                        </div>
+                        <div class="fakeimg">
+                            <p>image</p>
+                        </div>
+                        </div>
+                        <div class="card">
+                            <h3>follow me</h3>
+                            <p>some text</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer">
+                    <h2>footer</h2>
+                </div>
+            </div>
+        </body>
+    
+</html>
